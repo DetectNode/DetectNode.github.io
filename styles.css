@@ -594,17 +594,16 @@ img, svg { display: block; }
 
 /* -------------------------------------------------------------------- Demos */
 .demos {
-  background: var(--ink);
+  background: #8f3f24;
   color: #f4f2ec;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
 }
-.demos .eyebrow { color: #f0b39b; }
-.demos .section-head h2 { color: #fff; }
-.demos .section-head > p:last-child { color: #a8a49b; }
-.demos .demo-title-row h3 { color: #f4f2ec; }
-.demos .demo-duration { color: #a8a49b; }
-.demos .demo-card figcaption p { color: #a8a49b; }
+.demos .section-head h2 { color: #fff; font-size: clamp(36px, 4.8vw, 58px); }
+.demos .section-head > p:last-child { color: #f3ddd5; }
+.demos .demo-title-row h3 { color: #fff; }
+.demos .demo-duration { color: #f3ddd5; }
+.demos .demo-card figcaption p { color: #f3ddd5; }
 .demos .demo-video { border-color: rgba(255, 255, 255, 0.16); background: #23221f; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2); }
 .demos .demo-video video { background: #23221f; }
 .demo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(18px, 2.2vw, 26px); }

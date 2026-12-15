@@ -37,9 +37,9 @@
     </a>
 
     <nav class="nav" id="nav" aria-label="Sections">
+      <a href="#demos" data-i18n="nav.demos">Demo videos</a>
       <a href="#pipeline" data-i18n="nav.pipeline">Flow</a>
       <a href="#how" data-i18n="nav.how">How it works</a>
-      <a href="#demos" data-i18n="nav.demos">Demos videos</a>
       <a href="#analyses" data-i18n="nav.analyses">Analyses</a>
       <a href="#records" data-i18n="nav.records">Records</a>
       <a href="#faq" data-i18n="nav.faq">FAQ</a>
@@ -100,7 +100,7 @@
       <div class="hero-copy reveal">
         <p class="eyebrow" data-i18n="hero.eyebrow">Privacy-first edge AI for Axis cameras</p>
         <h1>
-          <span class="hero-line" data-i18n="hero.title1">Computer vision on the camera.</span>
+          <span class="hero-line" data-i18n="hero.title1">Computer vision at the edge.</span>
           <span class="hero-line hero-line-accent" data-i18n="hero.title2">Privacy by design.</span>
         </h1>
         <p class="lead">
@@ -109,6 +109,49 @@
         </p>
       </div>
 
+    </div>
+  </section>
+
+  <!-- =============================================================== Demos -->
+  <section class="section demos" id="demos">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <h2 data-i18n="demos.title">Demo videos</h2>
+      </div>
+
+      <div class="demo-grid">
+        <figure class="demo-card reveal" tabindex="-1">
+          <div class="demo-video">
+            <video controls playsinline preload="none" poster="videos/line-crossing-poster.jpg" width="1920" height="1048" aria-label="Line crossing demo" data-i18n-aria="demos.line.title">
+              <source src="videos/line-crossing.mp4" type="video/mp4" />
+              <a href="videos/line-crossing.mp4" data-i18n="demos.fallback">Download the video</a>
+            </video>
+          </div>
+          <figcaption>
+            <div class="demo-title-row">
+              <h3 data-i18n="demos.line.title">Line crossing: setup to counting</h3>
+              <span class="demo-duration">1:35</span>
+            </div>
+            <p data-i18n="demos.line.desc">Add your model, choose the target class, draw the line on the live image, set the rule.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="demo-card reveal" tabindex="-1">
+          <div class="demo-video">
+            <video controls playsinline preload="none" poster="videos/padim-anomaly-poster.jpg" width="1920" height="1080" aria-label="PaDiM anomaly demo" data-i18n-aria="demos.padim.title">
+              <source src="videos/padim-anomaly.mp4" type="video/mp4" />
+              <a href="videos/padim-anomaly.mp4" data-i18n="demos.fallback">Download the video</a>
+            </video>
+          </div>
+          <figcaption>
+            <div class="demo-title-row">
+              <h3 data-i18n="demos.padim.title">PaDiM: train an anomaly model</h3>
+              <span class="demo-duration">3:23</span>
+            </div>
+            <p data-i18n="demos.padim.desc">Capture normal images, train the model on a computer, drop it on the camera and set the anomaly threshold.</p>
+          </figcaption>
+        </figure>
+      </div>
     </div>
   </section>
 
@@ -427,50 +470,6 @@
           </div>
         </li>
       </ol>
-    </div>
-  </section>
-
-  <!-- =============================================================== Demos -->
-  <section class="section demos" id="demos">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="eyebrow" data-i18n="demos.eyebrow">Demos videos</p>
-        <h2 data-i18n="demos.title">See it running on the camera.</h2>
-      </div>
-
-      <div class="demo-grid">
-        <figure class="demo-card reveal" tabindex="-1">
-          <div class="demo-video">
-            <video controls playsinline preload="none" poster="videos/line-crossing-poster.jpg" width="1920" height="1048" aria-label="Line crossing demo" data-i18n-aria="demos.line.title">
-              <source src="videos/line-crossing.mp4" type="video/mp4" />
-              <a href="videos/line-crossing.mp4" data-i18n="demos.fallback">Download the video</a>
-            </video>
-          </div>
-          <figcaption>
-            <div class="demo-title-row">
-              <h3 data-i18n="demos.line.title">Line crossing: setup to counting</h3>
-              <span class="demo-duration">1:35</span>
-            </div>
-            <p data-i18n="demos.line.desc">Add your model, choose the target class, draw the line on the live image, set the rule.</p>
-          </figcaption>
-        </figure>
-
-        <figure class="demo-card reveal" tabindex="-1">
-          <div class="demo-video">
-            <video controls playsinline preload="none" poster="videos/padim-anomaly-poster.jpg" width="1920" height="1080" aria-label="PaDiM anomaly demo" data-i18n-aria="demos.padim.title">
-              <source src="videos/padim-anomaly.mp4" type="video/mp4" />
-              <a href="videos/padim-anomaly.mp4" data-i18n="demos.fallback">Download the video</a>
-            </video>
-          </div>
-          <figcaption>
-            <div class="demo-title-row">
-              <h3 data-i18n="demos.padim.title">PaDiM: train an anomaly model</h3>
-              <span class="demo-duration">3:23</span>
-            </div>
-            <p data-i18n="demos.padim.desc">Capture normal images, train the model on a computer, drop it on the camera and set the anomaly threshold.</p>
-          </figcaption>
-        </figure>
-      </div>
     </div>
   </section>
 
